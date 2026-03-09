@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attiqa Batool | Web Developer Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== THREE.JS CANVAS ===== -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ===== CURSOR GLOW ===== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>AB<span class="logo-bracket"> /&gt;</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-profile">
+        <img src="images/profile.jpg" alt="Attiqa Batool" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
+        <div class="profile-fallback" style="display:none"><i class="fas fa-user-astronaut"></i></div>
+      </div>
+      <div class="hero-badge glass-subtle">
+        <span class="pulse-dot"></span> Available for work
+      </div>
+      <h1 class="hero-name" data-text="Attiqa Batool">Attiqa Batool</h1>
+      <div class="hero-title-wrapper">
+        <span class="hero-title-line"></span>
+        <h2 class="hero-title">Web Developer</h2>
+        <span class="hero-title-line"></span>
+      </div>
+      <p class="hero-tagline">
+        I create <span class="text-gradient">futuristic</span>, functional, and
+        <span class="text-gradient">interactive</span> web experiences.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-glow">
+          <span class="btn-content"><i class="fas fa-rocket"></i> View My Work</span>
+          <span class="btn-glare"></span>
+        </a>
+        <a href="#contact" class="btn btn-glass">
+          <span class="btn-content"><i class="fas fa-paper-plane"></i> Contact Me</span>
+        </a>
+      </div>
+      <div class="hero-scroll-hint">
+        <div class="mouse">
+          <div class="mouse-wheel"></div>
+        </div>
+        <span>Scroll to explore</span>
+      </div>
+    </div>
+    <!-- Floating geometric shapes (CSS) -->
+    <div class="hero-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+      <div class="shape shape-4"></div>
+      <div class="shape shape-5"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-number">01</span>
+        <span class="heading-text">About Me</span>
+        <span class="heading-line"></span>
+      </h2>
+      <div class="about-grid">
+        <div class="about-image-col">
+          <div class="about-image-card glass-card tilt-card">
+            <div class="image-placeholder-3d">
+              <div class="placeholder-ring"></div>
+              <i class="fas fa-user-astronaut"></i>
+              <span>Profile Photo</span>
+            </div>
+            <div class="card-corner tl"></div>
+            <div class="card-corner tr"></div>
+            <div class="card-corner bl"></div>
+            <div class="card-corner br"></div>
+          </div>
+        </div>
+        <div class="about-text-col">
+          <div class="glass-card about-card tilt-card">
+            <p>
+              Hi! I'm <strong>Attiqa Batool</strong> — a passionate web developer who thrives on
+              turning complex ideas into elegant, user-friendly digital products. I bridge the gap
+              between design and technology, crafting full-stack applications that are as beautiful
+              as they are functional.
+            </p>
+            <p>
+              With a strong foundation in <strong>modern JavaScript</strong>, server-side frameworks,
+              and database architecture, I approach every project with curiosity and a
+              problem-solver's mindset. I believe great software starts with empathy for the user
+              and attention to every detail.
+            </p>
+            <p>
+              Beyond code, I'm constantly exploring new paradigms — from interactive 3D on the web
+              to algorithm design — always pushing myself to grow and deliver exceptional work.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-value">10+</span>
+                <span class="highlight-label">Technologies</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-value">7+</span>
+                <span class="highlight-label">Projects</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-value">&infin;</span>
+                <span class="highlight-label">Curiosity</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-number">02</span>
+        <span class="heading-text">Skills &amp; Tech</span>
+        <span class="heading-line"></span>
+      </h2>
+      <div class="skills-grid">
+        <!-- Web Dev -->
+        <div class="skill-card glass-card tilt-card">
+          <div class="skill-card-glow"></div>
+          <div class="skill-icon-wrap"><i class="fas fa-globe"></i></div>
+          <h3>Web Development</h3>
+          <div class="skill-list">
+            <span class="skill-chip"><i class="fab fa-html5"></i> HTML5</span>
+            <span class="skill-chip"><i class="fab fa-css3-alt"></i> CSS3</span>
+            <span class="skill-chip"><i class="fab fa-js-square"></i> JavaScript</span>
+            <span class="skill-chip"><i class="fab fa-node-js"></i> Node.js</span>
+            <span class="skill-chip"><i class="fas fa-server"></i> Express.js</span>
+            <span class="skill-chip"><i class="fas fa-database"></i> MongoDB</span>
+            <span class="skill-chip"><i class="fas fa-leaf"></i> Mongoose</span>
+            <span class="skill-chip"><i class="fas fa-exchange-alt"></i> REST API</span>
+            <span class="skill-chip"><i class="fab fa-git-alt"></i> Git &amp; GitHub</span>
+          </div>
+        </div>
+        <!-- CS Fundamentals -->
+        <div class="skill-card glass-card tilt-card">
+          <div class="skill-card-glow"></div>
+          <div class="skill-icon-wrap"><i class="fas fa-microchip"></i></div>
+          <h3>CS Fundamentals</h3>
+          <div class="skill-list">
+            <span class="skill-chip"><i class="fas fa-code"></i> Programming</span>
+            <span class="skill-chip"><i class="fas fa-project-diagram"></i> Data Structures</span>
+            <span class="skill-chip"><i class="fas fa-brain"></i> Algorithms</span>
+            <span class="skill-chip"><i class="fas fa-puzzle-piece"></i> Problem Solving</span>
+            <span class="skill-chip"><i class="fas fa-bug"></i> Debugging</span>
+          </div>
+        </div>
+        <!-- Tools -->
+        <div class="skill-card glass-card tilt-card">
+          <div class="skill-card-glow"></div>
+          <div class="skill-icon-wrap"><i class="fas fa-toolbox"></i></div>
+          <h3>Tools &amp; Office</h3>
+          <div class="skill-list">
+            <span class="skill-chip"><i class="fas fa-file-word"></i> MS Word</span>
+            <span class="skill-chip"><i class="fas fa-file-excel"></i> MS Excel</span>
+            <span class="skill-chip"><i class="fas fa-file-powerpoint"></i> PowerPoint</span>
+            <span class="skill-chip"><i class="fas fa-terminal"></i> CLI</span>
+            <span class="skill-chip"><i class="fab fa-github"></i> GitHub</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-number">03</span>
+        <span class="heading-text">Featured Projects</span>
+        <span class="heading-line"></span>
+      </h2>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card glass-card tilt-card">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <div class="project-card-icon"><i class="fas fa-gavel"></i></div>
+            <h3>Lawyer Consultation Platform</h3>
+            <p>A full-stack web application connecting clients with lawyers for online consultations, featuring authentication, booking, and lawyer profiles.</p>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card glass-card tilt-card">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <div class="project-card-icon"><i class="fas fa-hand-sparkles"></i></div>
+            <h3>Mehndi Booking Website</h3>
+            <p>An elegant booking platform for mehndi artists, allowing customers to browse designs, check availability, and schedule appointments online.</p>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card glass-card tilt-card">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <div class="project-card-icon"><i class="fas fa-gem"></i></div>
+            <h3>Luxury E-Commerce Store</h3>
+            <p>A premium online shopping experience with elegant product displays, cart management, and a sleek modern interface for luxury goods.</p>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card glass-card tilt-card">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <div class="project-card-icon"><i class="fas fa-user-graduate"></i></div>
+            <h3>Student Management System</h3>
+            <p>A comprehensive system for managing student records, grades, attendance, and academic performance tracking with an intuitive dashboard.</p>
+          </div>
+        </article>
+
+        <!-- Project 5 -->
+        <article class="project-card glass-card tilt-card">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <div class="project-card-icon"><i class="fas fa-palette"></i></div>
+            <h3>Portfolio Website</h3>
+            <p>A futuristic personal portfolio with Three.js 3D backgrounds, glassmorphism cards, GSAP animations, and fully responsive design.</p>
+          </div>
+        </article>
+
+        <!-- Project 6 -->
+        <article class="project-card glass-card tilt-card">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <div class="project-card-icon"><i class="fas fa-calendar-check"></i></div>
+            <h3>Appointment Booking System</h3>
+            <p>A scheduling platform enabling users to book, manage, and track appointments with real-time availability and notification features.</p>
+          </div>
+        </article>
+
+        <!-- Project 7 -->
+        <article class="project-card glass-card tilt-card">
+          <div class="project-card-glow"></div>
+          <div class="project-body">
+            <div class="project-card-icon"><i class="fas fa-tasks"></i></div>
+            <h3>Task Manager Web App</h3>
+            <p>A clean and efficient task management application with CRUD operations, priority levels, due dates, and an interactive drag-and-drop interface.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-heading">
+        <span class="heading-number">04</span>
+        <span class="heading-text">Get In Touch</span>
+        <span class="heading-line"></span>
+      </h2>
+      <p class="contact-intro">
+        Have a project in mind or want to collaborate? Let's connect!
+      </p>
+      <div class="contact-grid">
+        <!-- Info Column -->
+        <div class="contact-info">
+          <a href="mailto:attiqabatool9@gmail.com" class="contact-item glass-card tilt-card">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <span>attiqabatool9@gmail.com</span>
+            </div>
+          </a>
+          <a href="tel:+923441642841" class="contact-item glass-card tilt-card">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <span>0344-1642841</span>
+            </div>
+          </a>
+          <a href="https://github.com/attiqabatool9-droid" target="_blank" rel="noopener noreferrer" class="contact-item glass-card tilt-card">
+            <div class="contact-icon icon-github"><i class="fab fa-github"></i></div>
+            <div>
+              <h4>GitHub</h4>
+              <span>github.com/attiqabatool9-droid</span>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/attiqa-batool-672b012b9" target="_blank" rel="noopener noreferrer" class="contact-item glass-card tilt-card">
+            <div class="contact-icon icon-linkedin"><i class="fab fa-linkedin-in"></i></div>
+            <div>
+              <h4>LinkedIn</h4>
+              <span>linkedin.com/in/attiqa-batool</span>
+            </div>
+          </a>
+          <a href="https://www.instagram.com/attiqa908" target="_blank" rel="noopener noreferrer" class="contact-item glass-card tilt-card">
+            <div class="contact-icon icon-instagram"><i class="fab fa-instagram"></i></div>
+            <div>
+              <h4>Instagram</h4>
+              <span>@attiqa908</span>
+            </div>
+          </a>
+          <a href="https://wa.me/923441642841" target="_blank" rel="noopener noreferrer" class="contact-item glass-card tilt-card">
+            <div class="contact-icon icon-whatsapp"><i class="fab fa-whatsapp"></i></div>
+            <div>
+              <h4>WhatsApp</h4>
+              <span>0344-1642841</span>
+            </div>
+          </a>
+        </div>
+        <!-- Form Column -->
+        <form class="contact-form glass-card" id="contactForm">
+          <div class="form-row">
+            <div class="form-field">
+              <input type="text" id="fname" name="name" required placeholder=" " autocomplete="name" />
+              <label for="fname">Your Name</label>
+              <div class="field-glow"></div>
+            </div>
+            <div class="form-field">
+              <input type="email" id="femail" name="email" required placeholder=" " autocomplete="email" />
+              <label for="femail">Your Email</label>
+              <div class="field-glow"></div>
+            </div>
+          </div>
+          <div class="form-field">
+            <input type="text" id="fsubject" name="subject" required placeholder=" " />
+            <label for="fsubject">Subject</label>
+            <div class="field-glow"></div>
+          </div>
+          <div class="form-field">
+            <textarea id="fmessage" name="message" rows="5" required placeholder=" "></textarea>
+            <label for="fmessage">Message</label>
+            <div class="field-glow"></div>
+          </div>
+          <button type="submit" class="btn btn-glow btn-full">
+            <span class="btn-content"><i class="fas fa-paper-plane"></i> Send Message</span>
+            <span class="btn-glare"></span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#hero" class="footer-logo">
+        <span class="logo-bracket">&lt;</span>AB<span class="logo-bracket"> /&gt;</span>
+      </a>
+      <div class="footer-socials">
+        <a href="https://github.com/attiqabatool9-droid" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-icon social-github"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/attiqa-batool-672b012b9" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-icon social-linkedin"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.instagram.com/attiqa908" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon social-instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/923441642841" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="social-icon social-whatsapp"><i class="fab fa-whatsapp"></i></a>
+        <a href="mailto:attiqabatool9@gmail.com" aria-label="Email" class="social-icon social-email"><i class="fas fa-envelope"></i></a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Attiqa Batool &mdash; All rights reserved.</p>
+      <p class="footer-note">Designed &amp; built with <i class="fas fa-heart"></i> and <i class="fas fa-coffee"></i></p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top glass-subtle" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/923441642841" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
